@@ -1,0 +1,11 @@
+{
+  "name": "ecommerce-microservices",
+  "version": "1.0.0",
+  "scripts": {
+    "build-all": "docker-compose build",
+    "run": "docker-compose up -d",
+    "stop": "docker-compose down",
+    "restart": "npm run stop && npm run build-all && npm run run",
+    "logs": "docker-compose logs -f"
+  }
+}
